@@ -1,0 +1,28 @@
+
+html,body,#app{
+    height: 100%;
+    width: 100%;
+    margin:0px;
+    padding:0px;
+    font-size:16px;
+}
+
+.default-theme{
+    height: 100%;
+    width: 100%;
+    --theme-color: #002ea6; // 克莱因蓝
+    --theme-relative-color: #fcc630; // 栀子黄 - 相对主题色
+
+    .default-btn{
+        background-color: var(--theme-color);
+        color:white;
+        border-radius: 20px;
+        padding:5px 25px;
+        border: none;
+        cursor: pointer;
+        font-size:1rem;
+        letter-spacing: 2px;
+        border-bottom: 2px solid var(--theme-relative-color);
+
+    }
+}
