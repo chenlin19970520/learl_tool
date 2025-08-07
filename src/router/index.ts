@@ -6,18 +6,40 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: () => import('../views/home/index.vue')
+      component: () => import('@/views/home/index.vue')
+    }, {
+      path: '/example',
+      name: 'example',
+      component: () => import('@/views/example/home.vue'),
+
+      children: [
+        {
+          path: 'progress',
+          name: 'progress',
+          meta: {
+            name: "进度条"
+          },
+          component: () => import('@/views/example/children/progress.vue')
+        },
+        {
+          path: 'lottery',
+          name: 'lottery',
+          meta: {
+            name: "抽奖"
+          },
+          component: () => import('@/views/example/children/lottery.vue')
+        },
+        {
+          path:"card",
+          name:"card",
+          meta:{
+            name:"发光卡片"
+          },
+          component:()=>import("@/views/example/children/card.vue")
+        }
+      ]
     },
-    {
-      path: '/progress',
-      name: 'progress',
-      component: () => import('../views/example/progress.vue')
-    },
-    {
-      path: '/lottery',
-      name: 'lottery',
-      component: () => import('../views/example/lottery.vue')
-    }
+
   ]
 })
 

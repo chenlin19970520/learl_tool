@@ -16,5 +16,6 @@
     height: 100%;
     width:100%;
     padding:2rem;
+    box-sizing: border-box;
 }
 </style>

@@ -16,7 +16,7 @@
     </div>
 </template>
 
-<script setup>
+<script setup name="lottery">
 import { ref } from 'vue';
 
 const activeIndex = ref(0);

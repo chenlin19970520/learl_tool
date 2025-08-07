@@ -7,7 +7,7 @@
     </div>
 </template>
 
-<script setup>
+<script setup name="progress">
 import { ref } from 'vue';
 
 const progress = ref(0);
