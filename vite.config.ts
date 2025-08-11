@@ -14,6 +14,6 @@ export default defineConfig({
 
   // 配置端口号
   server: {
-    port: 8080
+    port: 8088
   }
 })
