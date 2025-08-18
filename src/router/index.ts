@@ -44,6 +44,22 @@ const router = createRouter({
             name: "元素变化"
           },
           component: () => import("@/views/example/children/change.vue")
+        },
+        {
+          path: "waterfall",
+          name: "waterfall",
+          meta: {
+            name: "瀑布流"
+          },
+          component: () => import("@/views/example/children/waterfall.vue")
+        },
+        {
+          path: "fireworks",
+          name: "fireworks",
+          meta: {
+            name: "烟花"
+          },
+          component: () => import("@/views/example/children/fireworks.vue")
         }
       ]
     },
