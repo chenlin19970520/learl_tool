@@ -36,6 +36,14 @@ const router = createRouter({
             name:"发光卡片"
           },
           component:()=>import("@/views/example/children/card.vue")
+        },
+        {
+          path: "change",
+          name: "change",
+          meta: {
+            name: "元素变化"
+          },
+          component: () => import("@/views/example/children/change.vue")
         }
       ]
     },
